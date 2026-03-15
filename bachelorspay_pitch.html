@@ -1,0 +1,116 @@
+
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: var(--font-sans); }
+  .pitch { max-width: 680px; padding: 0 0 2rem; }
+
+  .hero { padding: 2rem 1.5rem 1.5rem; border-bottom: 0.5px solid var(--color-border-tertiary); }
+  .badge { display: inline-block; background: var(--color-background-info); color: var(--color-text-info); font-size: 11px; font-weight: 500; padding: 3px 10px; border-radius: var(--border-radius-md); margin-bottom: 12px; letter-spacing: 0.04em; text-transform: uppercase; }
+  .hero h1 { font-size: 28px; font-weight: 500; color: var(--color-text-primary); line-height: 1.2; margin-bottom: 10px; }
+  .hero h1 span { color: var(--color-text-info); }
+  .tagline { font-size: 15px; color: var(--color-text-secondary); line-height: 1.6; max-width: 560px; }
+
+  .section { padding: 1.5rem 1.5rem 0; }
+  .section-label { font-size: 11px; font-weight: 500; color: var(--color-text-tertiary); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 10px; }
+
+  .problem-box { background: var(--color-background-danger); border: 0.5px solid var(--color-border-danger); border-radius: var(--border-radius-lg); padding: 1rem 1.25rem; }
+  .problem-box p { font-size: 14px; color: var(--color-text-danger); line-height: 1.65; }
+
+  .stats-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 1rem; }
+  .stat { background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 0.85rem 1rem; }
+  .stat .num { font-size: 22px; font-weight: 500; color: var(--color-text-primary); }
+  .stat .lbl { font-size: 12px; color: var(--color-text-secondary); margin-top: 2px; }
+
+  .pillars { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 1rem; }
+  .pillar { background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 1rem 1.1rem; }
+  .pillar .icon { font-size: 16px; margin-bottom: 8px; }
+  .pillar h3 { font-size: 13px; font-weight: 500; color: var(--color-text-primary); margin-bottom: 4px; }
+  .pillar p { font-size: 12px; color: var(--color-text-secondary); line-height: 1.55; }
+
+  .how-row { display: flex; align-items: flex-start; gap: 14px; margin-top: 10px; }
+  .step-num { min-width: 26px; height: 26px; background: var(--color-background-info); color: var(--color-text-info); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 500; margin-top: 1px; }
+  .step-text { font-size: 13px; color: var(--color-text-secondary); line-height: 1.6; }
+  .step-text strong { color: var(--color-text-primary); font-weight: 500; }
+
+  .loan-box { background: var(--color-background-warning); border: 0.5px solid var(--color-border-warning); border-radius: var(--border-radius-lg); padding: 1rem 1.25rem; margin-top: 1rem; }
+  .loan-box h3 { font-size: 13px; font-weight: 500; color: var(--color-text-warning); margin-bottom: 6px; }
+  .loan-box p { font-size: 13px; color: var(--color-text-warning); line-height: 1.6; }
+
+  .outcome { background: var(--color-background-success); border: 0.5px solid var(--color-border-success); border-radius: var(--border-radius-lg); padding: 1.1rem 1.25rem; margin-top: 1rem; }
+  .outcome p { font-size: 15px; color: var(--color-text-success); line-height: 1.65; font-weight: 500; }
+
+  .divider { height: 0.5px; background: var(--color-border-tertiary); margin: 1.5rem 1.5rem 0; }
+</style>
+
+<div class="pitch">
+
+  <div class="hero">
+    <div class="badge">Fintech · Room Finance</div>
+    <h1>Manage your room's money<br>without the <span>drama</span></h1>
+    <p class="tagline">BachelorsPay is a shared finance app for bachelors — automates room expenses, splits costs fairly, tracks every rupee, and even handles micro-loans when money gets tight mid-month.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-label">The problem</div>
+    <div class="problem-box">
+      <p>Young working adults sharing rooms face the same monthly headache — who paid the rent? Who owes for groceries? Did the electricity bill go through? These small money questions create trust issues, awkward conversations, and real mental stress that spills into their personal and professional lives.</p>
+    </div>
+    <div class="stats-row">
+      <div class="stat"><div class="num">60M+</div><div class="lbl">Urban bachelors in India sharing accommodation</div></div>
+      <div class="stat"><div class="num">₹8K–25K</div><div class="lbl">Monthly shared expenses per room on average</div></div>
+      <div class="stat"><div class="num">#1</div><div class="lbl">Reason for flatmate conflicts: money disagreements</div></div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="section">
+    <div class="section-label">How it works</div>
+    <div class="how-row"><div class="step-num">1</div><p class="step-text"><strong>Create a room.</strong> Invite your flatmates. Set fixed shared expenses — rent, electricity, water, internet, maintenance — once a month and forget it.</p></div>
+    <div class="how-row"><div class="step-num">2</div><p class="step-text"><strong>Pool a budget.</strong> Each person contributes an agreed amount (say ₹1,000) into a shared groceries & food wallet that auto-deducts as purchases happen.</p></div>
+    <div class="how-row"><div class="step-num">3</div><p class="step-text"><strong>Pay and split instantly.</strong> Scan a QR or enter a number, tag the expense (rice, Dmart, rent, oil), and the app automatically splits it among the people who benefit — dues are sent to everyone.</p></div>
+    <div class="how-row"><div class="step-num">4</div><p class="step-text"><strong>See everything at a glance.</strong> Personal dashboard + room dashboard + transaction timeline. Who owes what, what's left in the shared budget, and a complete payment proof history.</p></div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="section">
+    <div class="section-label">Core features</div>
+    <div class="pillars">
+      <div class="pillar">
+        <div class="icon">🏠</div>
+        <h3>Room dashboard</h3>
+        <p>Live view of all shared expenses, who's paid, who hasn't, and remaining budget in each category.</p>
+      </div>
+      <div class="pillar">
+        <div class="icon">💳</div>
+        <h3>Built-in payment gateway</h3>
+        <p>UPI, QR scan, number entry — pay directly inside the app. Every payment auto-logged with a tag.</p>
+      </div>
+      <div class="pillar">
+        <div class="icon">📋</div>
+        <h3>Transaction timeline</h3>
+        <p>Visual history of every payment with category tags — proof for every rupee spent or received.</p>
+      </div>
+      <div class="pillar">
+        <div class="icon">🤝</div>
+        <h3>Smart split & dues</h3>
+        <p>Flexible splits by number of users. Auto-reminders for pending dues. No more manual follow-ups.</p>
+      </div>
+    </div>
+    <div class="loan-box">
+      <h3>Micro-loan module</h3>
+      <p>When someone's short mid-month, they can defer a payment to next month with a small interest charge. A built-in credit score based on transaction history keeps the system accountable — no escaping dues.</p>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="section">
+    <div class="section-label">The outcome</div>
+    <div class="outcome">
+      <p>Zero mental energy wasted on money calculations. Zero trust issues. Zero mid-month clashes. Bachelors open the app, see their numbers, pay in a click, and get back to their lives.</p>
+    </div>
+  </div>
+
+</div>
